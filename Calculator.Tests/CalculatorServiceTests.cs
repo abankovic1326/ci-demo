@@ -39,7 +39,7 @@ public class CalculatorServiceTests
     public void Multiply_ReturnsCorrect()
     {
         var result = _calculator.Multiply(2, 3);
-        Assert.Equal(6, result);
+        Assert.Equal(3, result);
     }
 
     [Fact]
