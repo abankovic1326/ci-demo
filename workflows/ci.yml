@@ -43,7 +43,7 @@ jobs:
            dotnet-version: '8.x'
 
       - name: Restore
-        run: dotnet restore
+        run: dotnet test
 
     
 
